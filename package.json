@@ -1,0 +1,31 @@
+{
+  "name": "eletric-simulator",
+  "version": "1.0.0",
+  "description": "Sandbox no navegador para documentar e simular a instalação elétrica residencial: quadro de distribuição, disjuntores, DR, interruptores paralelos e intermediários. Padrão brasileiro 127/220 V.",
+  "keywords": [
+    "eletrica",
+    "simulador",
+    "residencial",
+    "nbr-5410",
+    "three-way",
+    "diagrama-unifilar",
+    "svg",
+    "vanilla-js"
+  ],
+  "homepage": "https://devmvrborges.github.io/eletric-simulator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devmvrborges/eletric-simulator.git"
+  },
+  "author": "devmvrborges",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "test": "node testes/motor.test.js && node testes/interface.test.js",
+    "test:motor": "node testes/motor.test.js",
+    "test:ui": "node testes/interface.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}

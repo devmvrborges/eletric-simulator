@@ -1,0 +1,17 @@
+# dependências (só o jsdom dos testes)
+node_modules/
+package-lock.json
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editores
+.vscode/
+.idea/
+*.swp
+
+# saídas temporárias
+*.log
+diag.svg
